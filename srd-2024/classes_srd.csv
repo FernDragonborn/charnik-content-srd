@@ -1,4 +1,4 @@
-#content-hash: xxh64:d5f4b078539db607
+#content-hash: xxh64:b59aa2e4fd270af4
 #content-source: SRD 5.2.1
 #content-systems: 5.5e
 #content-url: https://dnd.wizards.com/resources/systems-reference-document
@@ -12,10 +12,10 @@ bard,d8,cha,"dex,cha",full,,prepared,cha,prepared,3,any,simple,light,3,"4,8,12,1
 cleric,d8,wis,"wis,cha",full,,prepared,wis,prepared,2,"history,insight,medicine,persuasion,religion",simple,"light,medium,shield",3,"4,8,12,16,19",chain_shirt + shield + mace + holy_symbol + priests_pack + 7gp | 110gp,,Cleric,,,
 druid,d8,wis,"int,wis",full,,prepared,wis,prepared,2,"animal_handling,arcana,insight,medicine,nature,perception,religion,survival",simple,"light,shield",3,"4,8,12,16,19",leather_armor + shield + sickle + quarterstaff + explorers_pack + herbalism_kit + 9gp | 50gp,,Druid,,,
 fighter,d10,"str,dex","str,con",none,,,,,2,"acrobatics,animal_handling,athletics,history,insight,intimidation,persuasion,perception,survival","simple,martial","light,medium,heavy,shield",3,"4,6,8,12,14,16,19",chain_mail + greatsword + flail + 8*javelin + dungeoneers_pack + 4gp | studded_leather_armor + scimitar + shortsword + longbow + arrows + quiver + dungeoneers_pack + 11gp | 155gp,,Fighter,,,
-monk,d8,"dex,wis","str,dex",none,,,,,2,"acrobatics,athletics,history,insight,religion,stealth","simple,scimitar,shortsword,hand_crossbow",,3,"4,8,12,16,19",spear + 5*dagger + any.artisans_tools/musical_instrument + explorers_pack + 11gp | 50gp,,Monk,,,
+monk,d8,"dex,wis","str,dex",none,,,,,2,"acrobatics,athletics,history,insight,religion,stealth","simple,scimitar,shortsword,hand_crossbow",none,3,"4,8,12,16,19",spear + 5*dagger + any.artisans_tools/musical_instrument + explorers_pack + 11gp | 50gp,,Monk,,,
 paladin,d10,"str,cha","wis,cha",half,half_up,prepared,cha,prepared,2,"athletics,insight,intimidation,medicine,persuasion,religion","simple,martial","light,medium,heavy,shield",3,"4,8,12,16,19",chain_mail + shield + longsword + 6*javelin + holy_symbol + priests_pack + 9gp | 150gp,,Paladin,,,
 ranger,d10,"dex,wis","str,dex",half,half_up,prepared,wis,prepared,3,"animal_handling,athletics,insight,investigation,nature,perception,stealth,survival","simple,martial","light,medium,shield",3,"4,8,12,16,19",studded_leather_armor + scimitar + shortsword + longbow + arrows + quiver + druidic_focus + explorers_pack + 7gp | 150gp,,Ranger,,,
 rogue,d8,dex,"dex,int",none,,,,,4,"acrobatics,athletics,deception,insight,intimidation,investigation,perception,persuasion,sleight_of_hand,stealth","simple,rapier,scimitar,shortsword,whip,hand_crossbow",light,3,"4,8,10,12,16,19",leather_armor + 2*dagger + shortsword + shortbow + arrows + quiver + thieves_tools + burglars_pack + 8gp | 100gp,,Rogue,,,
-sorcerer,d6,cha,"con,cha",full,,prepared,cha,prepared,2,"arcana,deception,insight,intimidation,persuasion,religion",simple,,3,"4,8,12,16,19",spear + 2*dagger + arcane_focus + dungeoneers_pack + 28gp | 50gp,,Sorcerer,,,
+sorcerer,d6,cha,"con,cha",full,,prepared,cha,prepared,2,"arcana,deception,insight,intimidation,persuasion,religion",simple,none,3,"4,8,12,16,19",spear + 2*dagger + arcane_focus + dungeoneers_pack + 28gp | 50gp,,Sorcerer,,,
 warlock,d8,cha,"wis,cha",pact,,prepared,cha,prepared,2,"arcana,deception,history,intimidation,investigation,nature,religion",simple,light,3,"4,8,12,16,19",leather_armor + sickle + 2*dagger + arcane_focus + book + scholars_pack + 15gp | 100gp,,Warlock,,,
-wizard,d6,int,"int,wis",full,,prepared,int,spellbook,2,"arcana,history,insight,investigation,medicine,nature,religion",simple,,3,"4,8,12,16,19",2*dagger + quarterstaff + robe + spellbook + scholars_pack + 5gp | 55gp,,Wizard,,,
+wizard,d6,int,"int,wis",full,,prepared,int,spellbook,2,"arcana,history,insight,investigation,medicine,nature,religion",simple,none,3,"4,8,12,16,19",2*dagger + quarterstaff + robe + spellbook + scholars_pack + 5gp | 55gp,,Wizard,,,
