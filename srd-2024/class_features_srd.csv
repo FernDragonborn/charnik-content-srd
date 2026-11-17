@@ -1,10 +1,10 @@
-#content-hash: xxh64:624baf88ba7dd976
+#content-hash: xxh64:7e3b8b9c94b67afe
 #content-source: SRD 5.2.1
 #content-systems: 5.5e
 #content-url: https://dnd.wizards.com/resources/systems-reference-document
 #content-license: CC-BY-4.0
 #content-id: 019f6ae3-f9e9-7ad8-b3a8-4511aa623e30
-#content-updated_at: 2026-10-22
+#content-updated_at: 2026-11-17
 #content-schema: 1
 id,class_id,level,subclass_id,expertise_slots,mastery_slots,effects,name_en,name_uk,text_en,text_uk,choose,feat_choice,language_grants,spells,spells_as
 barbarian_rage,barbarian,1,,,,"grant_resource:rage:step(class_level.barbarian, 1->2, 3->3, 6->4, 12->5, 17->6):short_one",Rage,,"You can imbue yourself with a primal power called Rage, a force that grants you extraordinary might and resilience. You can enter it as a Bonus Action if you aren't wearing Heavy armor.
@@ -387,7 +387,7 @@ The number of times you can cast the spell without a spell slot increases when y
 ranger_weapon_mastery,ranger,1,,,2@1,,Weapon Mastery,,"Your training with weapons allows you to use the mastery properties of two kinds of weapons of your
 choice with which you have proficiency, such as Longbows and Shortswords.
 Whenever you finish a Long Rest, you can change the kinds of weapons you chose. For example, you could switch to using the mastery properties of Scimitars and Longswords.",,,,,,
-ranger_deft_explorer,ranger,2,,,,,Deft Explorer,,"Thanks to your travels, you gain the following benefits.
+ranger_deft_explorer,ranger,2,,1@2,,,Deft Explorer,,"Thanks to your travels, you gain the following benefits.
 _Expertise._ Choose one of your skill proficiencies with which you lack Expertise. You gain Expertise in that skill.
 _Languages._ You know two languages of your choice from the language tables in ""Character Creation.""",,,,,,
 ranger_fighting_style,ranger,2,,,,,Fighting Style,,"You gain a Fighting Style feat of your choice (see ""Feats""). Instead of choosing one of those feats, you can choose the option below.

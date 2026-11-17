@@ -1,11 +1,11 @@
-#content-hash: xxh64:144b99b81fa0db68
+#content-hash: xxh64:685b56de1c479e20
 #content-source: SRD 5.1
 #content-systems: 5e
 #content-url: https://dnd.wizards.com/resources/systems-reference-document
 #content-license: CC-BY-4.0
 #content-id: 019f6ae3-fce9-7a08-a279-ae8d4b1fe0b9
 #content-schema: 3
-#content-updated_at: 2026-11-03
+#content-updated_at: 2026-11-17
 id,kind,valence,max_level,effects,name_en,name_uk,text_en,text_uk
 blinded,condition,harmful,1,disadvantage:attack;note:Attacks against you have Advantage;note:You automatically fail any check that requires sight,Blinded,,"•A blinded creature can't see and automatically fails any ability check that requires sight.
 •Attack rolls against the creature have advantage,and the creature's attack rolls have disadvantage.",
@@ -19,7 +19,7 @@ DeathIf an already exhausted creature suffers another effect that causes exhaust
 A creature suffers the effect of its current level of exhaustion as well as all lower levels. For example, a creature suffering level 2 exhaustion has its speed halved and has disadvantage on ability checks.
 An effect that removes exhaustion reduces its level as specified in the effect's description, with all exhaustion effects ending if a creature's exhaustion level is reduced below 1.
 Finishing a long rest reduces a creature's exhaustion level by 1, provided that the creature has also ingested some food and drink.",
-frightened,condition,harmful,1,disadvantage:attack;disadvantage:skills;note:Applies while the source of fear is in line of sight;note:You can't willingly move closer to the source of fear,Frightened,,"•A frightened creature has disadvantage on ability checks and attack rolls while the source of its fear is within line of sight.
+frightened,condition,harmful,1,disadvantage:attack;disadvantage:ability_checks;note:Applies while the source of fear is in line of sight;note:You can't willingly move closer to the source of fear,Frightened,,"•A frightened creature has disadvantage on ability checks and attack rolls while the source of its fear is within line of sight.
 •The creature can't willingly move closer to the source of its fear.",
 grappled,condition,harmful,1,set_override:speed:0;block_bonus:speed;note:Ends if the grappler is Incapacitated or you're moved out of its reach,Grappled,,"•A grappled creature's speed becomes 0, and itcan't benefit from any bonus to its speed.
 •The condition ends if the grappler is incapacitated(see the condition).
@@ -38,7 +38,7 @@ petrified,condition,harmful,1,apply_condition:incapacitated;set_override:speed:0
 •The creature automatically fails Strength andDexterity saving throws.
 •The creature has resistance to all damage.
 •The creature is immune to poison and disease,although a poison or disease already in its system is suspended, not neutralized.",
-poisoned,condition,harmful,1,disadvantage:attack;disadvantage:skills,Poisoned,,•A poisoned creature has disadvantage on attack rolls and ability checks.,
+poisoned,condition,harmful,1,disadvantage:attack;disadvantage:ability_checks,Poisoned,,•A poisoned creature has disadvantage on attack rolls and ability checks.,
 prone,condition,harmful,1,"disadvantage:attack;note:An attack against you has Advantage if the attacker is within 5 ft, otherwise Disadvantage",Prone,,"•A prone creature's only movement option is to crawl, unless it stands up and thereby ends the condition.
 •The creature has disadvantage on attack rolls.
 •An attack roll against the creature has advantage ifthe attacker is within 5 feet of the creature.Otherwise, the attack roll has disadvantage.",
@@ -54,4 +54,4 @@ unconscious,condition,harmful,1,apply_condition:incapacitated;apply_condition:pr
 •Attack rolls against the creature have advantage.
 •Any attack that hits the creature is a critical hit ifthe attacker is within 5 feet of the creature.
 The Celtic, Egyptian, Greek, and Norse pantheons are fantasy interpretations of historical religions from our world's ancient times. They include deities that are most appropriate for use in a game, divorced from their historical context in the real world and united into pantheons that serve the needs of the game.",
-rage,condition,helpful,1,"damage_sensitivity:resist:bludgeoning;damage_sensitivity:resist:piercing;damage_sensitivity:resist:slashing;advantage:save.str;advantage:skill.athletics;flat_bonus:damage.melee,str+step(class_level.barbarian, 1->2, 9->3, 16->4);blocks_concentration;blocks_spellcasting",Rage,,"While raging, you have resistance to bludgeoning, piercing, and slashing damage, advantage on Strength checks and Strength saving throws, and deal bonus damage with Strength attacks.",
+rage,condition,helpful,1,"damage_sensitivity:resist:bludgeoning;damage_sensitivity:resist:piercing;damage_sensitivity:resist:slashing;advantage:save.str;advantage:check.str;flat_bonus:damage.melee,str+step(class_level.barbarian, 1->2, 9->3, 16->4);blocks_concentration;blocks_spellcasting",Rage,,"While raging, you have resistance to bludgeoning, piercing, and slashing damage, advantage on Strength checks and Strength saving throws, and deal bonus damage with Strength attacks.",

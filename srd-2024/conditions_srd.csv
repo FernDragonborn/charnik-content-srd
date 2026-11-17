@@ -1,11 +1,11 @@
-#content-hash: xxh64:d8af097c0a641350
+#content-hash: xxh64:094fc71957535af4
 #content-source: SRD 5.2.1
 #content-systems: 5.5e
 #content-url: https://dnd.wizards.com/resources/systems-reference-document
 #content-license: CC-BY-4.0
 #content-id: 019f6ae3-f972-79f0-8cbe-db82843f9ea2
 #content-schema: 3
-#content-updated_at: 2026-11-03
+#content-updated_at: 2026-11-17
 id,kind,valence,max_level,effects,name_en,name_uk,text_en,text_uk
 blinded,condition,harmful,1,disadvantage:attack;note:Attacks against you have Advantage;note:You automatically fail any check that requires sight,Blinded,,"While you have the Blinded condition, you experience the following effects.
 _Can't See._ You can't see and automatically fail any ability check that requires sight.
@@ -20,7 +20,7 @@ _Exhaustion Levels._ This condition is cumulative. Each time you receive it, you
 _D20 Tests Affected._ When you make a D20 Test, the roll is reduced by 2 times your Exhaustion level.
 _Speed Reduced._ Your Speed is reduced by a number of feet equal to 5 times your Exhaustion level.
 _Removing Exhaustion Levels._ Finishing a Long Rest removes 1 of your Exhaustion levels. When your Exhaustion level reaches 0, the condition ends.",
-frightened,condition,harmful,1,disadvantage:attack;disadvantage:skills;note:Applies while the source of fear is in line of sight;note:You can't willingly move closer to the source of fear,Frightened,,"While you have the Frightened condition, you experience the following effects.
+frightened,condition,harmful,1,disadvantage:attack;disadvantage:ability_checks;note:Applies while the source of fear is in line of sight;note:You can't willingly move closer to the source of fear,Frightened,,"While you have the Frightened condition, you experience the following effects.
 _Ability Checks and Attacks Affected._ You have Disadvantage on ability checks and attack rolls while the source of fear is within line of sight.
 _Can't Approach._ You can't willingly move closer to the source of fear.",
 grappled,condition,harmful,1,set_override:speed:0;block_bonus:speed;note:Ends if the grappler is Incapacitated or you're moved out of its reach,Grappled,,"While you have the Grappled condition, you experience the following effects.
@@ -50,7 +50,7 @@ _Attacks Affected._ Attack rolls against you have Advantage.
 _Saving Throws Affected._ You automatically fail Strength and Dexterity saving throws.
 _Resist Damage._ You have Resistance to all damage.
 _Poison Immunity._ You have Immunity to the Poisoned condition.",
-poisoned,condition,harmful,1,disadvantage:attack;disadvantage:skills,Poisoned,,"While you have the Poisoned condition, you experience the following effect.
+poisoned,condition,harmful,1,disadvantage:attack;disadvantage:ability_checks,Poisoned,,"While you have the Poisoned condition, you experience the following effect.
 _Ability Checks and Attacks Affected._ You have Disadvantage on attack rolls and ability checks.",
 prone,condition,harmful,1,"disadvantage:attack;note:An attack against you has Advantage if the attacker is within 5 ft, otherwise Disadvantage",Prone,,"While you have the Prone condition, you experience the following effects.
 _Restricted Movement._ Your only movement options are to crawl or to spend an amount of movement equal to half your Speed (round down) to right yourself and thereby end the condition. If your Speed is 0, you can't right yourself.
@@ -70,4 +70,4 @@ _Attacks Affected._ Attack rolls against you have Advantage.
 _Saving Throws Affected._ You automatically fail Strength and Dexterity saving throws.
 _Automatic Critical Hits._ Any attack roll that hits you is a Critical Hit if the attacker is within 5 feet of you.
 _Unaware._ You're unaware of your surroundings.",
-rage,condition,helpful,1,"damage_sensitivity:resist:bludgeoning;damage_sensitivity:resist:piercing;damage_sensitivity:resist:slashing;advantage:save.str;advantage:skill.athletics;flat_bonus:damage.str+step(class_level.barbarian, 1->2, 9->3, 16->4);blocks_concentration;blocks_spellcasting",Rage,,"While raging, you have resistance to bludgeoning, piercing, and slashing damage, advantage on Strength checks and Strength saving throws, and deal bonus damage with Strength attacks.",
+rage,condition,helpful,1,"damage_sensitivity:resist:bludgeoning;damage_sensitivity:resist:piercing;damage_sensitivity:resist:slashing;advantage:save.str;advantage:check.str;flat_bonus:damage.str+step(class_level.barbarian, 1->2, 9->3, 16->4);blocks_concentration;blocks_spellcasting",Rage,,"While raging, you have resistance to bludgeoning, piercing, and slashing damage, advantage on Strength checks and Strength saving throws, and deal bonus damage with Strength attacks.",
