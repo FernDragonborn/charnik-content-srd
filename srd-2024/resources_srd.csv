@@ -1,4 +1,4 @@
-#content-hash: xxh64:cce4c07c131ccd44
+#content-hash: xxh64:0c4874bf4793902d
 #content-source: SRD 5.2.1
 #content-systems: 5.5e
 #content-url: https://dnd.wizards.com/resources/systems-reference-document
@@ -29,3 +29,4 @@ boon_of_fate,Boon of Fate,,,
 innate_sorcery,Innate Sorcery,,,
 favored_enemy,Favored Enemy,,,
 paladins_smite,Paladin's Smite,,,
+magical_cunning,Magical Cunning,,,

@@ -1,4 +1,4 @@
-#content-hash: xxh64:4b8c429eaa94f68e
+#content-hash: xxh64:3459d56a407bfaf4
 #content-source: SRD 5.2.1
 #content-systems: 5.5e
 #content-url: https://dnd.wizards.com/resources/systems-reference-document
@@ -42,3 +42,5 @@ ranger_favored_enemy_cast,favored_enemy,1,note:Cast Hunter's Mark without expend
 monk_deflect_attacks_reduce,,,roll:1d10+dex_mod+class_level.monk,reaction,,Deflect Attacks,,"When an attack hits you and includes Bludgeoning, Piercing, or Slashing damage, take a Reaction to roll the reduction.",,monk_deflect_attacks
 monk_slow_fall_reduce,,,roll:5*class_level.monk,reaction,,Slow Fall,,"When you fall, use your reaction to reduce falling damage by five times your monk level.",,monk_slow_fall
 bard_cutting_words,bardic_inspiration,1,"roll:1d step(class_level.bard, 1->6, 5->8, 10->10, 15->12)",reaction,,Cutting Words,,Roll the Bardic Inspiration die and subtract the result from the target’s roll.,,college_of_lore_cutting_words
+warlock_magical_cunning_recover,magical_cunning,1,recover_pact_slots:half_up,free,,Magical Cunning,,"After performing a 1-minute rite, regain expended Pact Magic spell slots up to half your maximum (rounded up).",,
+fighter_tactical_mind_roll,second_wind,1,roll_confirm_spend:1d10,free,,Tactical Mind,,"After a failed ability check, add 1d10 to the check. Expend a use of Second Wind only if it succeeds.",,fighter_tactical_mind
