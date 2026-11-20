@@ -1,0 +1,17 @@
+#content-hash: xxh64:700a650f89f4a90c
+#content-source: SRD 5.1
+#content-systems: 5e
+#content-url: https://dnd.wizards.com/resources/systems-reference-document
+#content-license: CC-BY-4.0
+#content-updated_at: 2026-11-20
+#content-id: 175aa43b-dc8d-49f7-9ca8-c392908189b6
+#content-schema: 3
+#content-type: option
+id,option_of,name_en,spells,cantrips
+circle_land_arctic,class_feature:circleoftheland_circle_spells,Arctic,"hold_person@3,spike_growth@3,sleet_storm@5,slow@5,freedom_of_movement@7,ice_storm@7,commune_with_nature@9,cone_of_cold@9",
+circle_land_coast,class_feature:circleoftheland_circle_spells,Coast,"mirror_image@3,misty_step@3,water_breathing@5,water_walk@5,control_water@7,freedom_of_movement@7,conjure_elemental@9,scrying@9",
+circle_land_desert,class_feature:circleoftheland_circle_spells,Desert,"blur@3,silence@3,create_food_and_water@5,protection_from_energy@5,blight@7,hallucinatory_terrain@7,insect_plague@9,wall_of_stone@9",
+circle_land_forest,class_feature:circleoftheland_circle_spells,Forest,"barkskin@3,spider_climb@3,call_lightning@5,plant_growth@5,divination@7,freedom_of_movement@7,commune_with_nature@9,tree_stride@9",
+circle_land_grassland,class_feature:circleoftheland_circle_spells,Grassland,"invisibility@3,pass_without_trace@3,daylight@5,haste@5,divination@7,freedom_of_movement@7,dream@9,insect_plague@9",
+circle_land_mountain,class_feature:circleoftheland_circle_spells,Mountain,"spider_climb@3,spike_growth@3,lightning_bolt@5,meld_into_stone@5,stone_shape@7,stoneskin@7,passwall@9,wall_of_stone@9",
+circle_land_swamp,class_feature:circleoftheland_circle_spells,Swamp,"acid_arrow@3,darkness@3,water_walk@5,stinking_cloud@5,freedom_of_movement@7,locate_creature@7,insect_plague@9,scrying@9",

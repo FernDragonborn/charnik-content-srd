@@ -1,0 +1,14 @@
+#content-hash: xxh64:6f0fb7bd0b70580c
+#content-source: SRD 5.2.1
+#content-systems: 5.5e
+#content-url: https://dnd.wizards.com/resources/systems-reference-document
+#content-license: CC-BY-4.0
+#content-updated_at: 2026-11-20
+#content-id: e8d993db-2241-4bb0-9d42-288b5f72bbe8
+#content-schema: 3
+#content-type: option
+id,option_of,name_en,spells,cantrips
+circle_land_arid,class_feature:circle_of_the_land_circle_of_the_land_spells,Arid,"blur@3,burning_hands@3,fire_bolt@3,fireball@5,blight@7,wall_of_stone@9",
+circle_land_polar,class_feature:circle_of_the_land_circle_of_the_land_spells,Polar,"fog_cloud@3,hold_person@3,ray_of_frost@3,sleet_storm@5,ice_storm@7,cone_of_cold@9",
+circle_land_temperate,class_feature:circle_of_the_land_circle_of_the_land_spells,Temperate,"misty_step@3,shocking_grasp@3,sleep@3,lightning_bolt@5,freedom_of_movement@7,tree_stride@9",
+circle_land_tropical,class_feature:circle_of_the_land_circle_of_the_land_spells,Tropical,"acid_splash@3,ray_of_sickness@3,web@3,stinking_cloud@5,polymorph@7,insect_plague@9",
