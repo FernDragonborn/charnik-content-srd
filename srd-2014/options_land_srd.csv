@@ -1,4 +1,4 @@
-#content-hash: xxh64:700a650f89f4a90c
+#content-hash: xxh64:ee95c1e3a4a749ff
 #content-source: SRD 5.1
 #content-systems: 5e
 #content-url: https://dnd.wizards.com/resources/systems-reference-document
@@ -7,11 +7,46 @@
 #content-id: 175aa43b-dc8d-49f7-9ca8-c392908189b6
 #content-schema: 3
 #content-type: option
-id,option_of,name_en,spells,cantrips
-circle_land_arctic,class_feature:circleoftheland_circle_spells,Arctic,"hold_person@3,spike_growth@3,sleet_storm@5,slow@5,freedom_of_movement@7,ice_storm@7,commune_with_nature@9,cone_of_cold@9",
-circle_land_coast,class_feature:circleoftheland_circle_spells,Coast,"mirror_image@3,misty_step@3,water_breathing@5,water_walk@5,control_water@7,freedom_of_movement@7,conjure_elemental@9,scrying@9",
-circle_land_desert,class_feature:circleoftheland_circle_spells,Desert,"blur@3,silence@3,create_food_and_water@5,protection_from_energy@5,blight@7,hallucinatory_terrain@7,insect_plague@9,wall_of_stone@9",
-circle_land_forest,class_feature:circleoftheland_circle_spells,Forest,"barkskin@3,spider_climb@3,call_lightning@5,plant_growth@5,divination@7,freedom_of_movement@7,commune_with_nature@9,tree_stride@9",
-circle_land_grassland,class_feature:circleoftheland_circle_spells,Grassland,"invisibility@3,pass_without_trace@3,daylight@5,haste@5,divination@7,freedom_of_movement@7,dream@9,insect_plague@9",
-circle_land_mountain,class_feature:circleoftheland_circle_spells,Mountain,"spider_climb@3,spike_growth@3,lightning_bolt@5,meld_into_stone@5,stone_shape@7,stoneskin@7,passwall@9,wall_of_stone@9",
-circle_land_swamp,class_feature:circleoftheland_circle_spells,Swamp,"acid_arrow@3,darkness@3,water_walk@5,stinking_cloud@5,freedom_of_movement@7,locate_creature@7,insect_plague@9,scrying@9",
+id,option_of,name_en,spells,cantrips,text_en
+circle_land_arctic,class_feature:circleoftheland_circle_spells,Arctic,"hold_person@3,spike_growth@3,sleet_storm@5,slow@5,freedom_of_movement@7,ice_storm@7,commune_with_nature@9,cone_of_cold@9",,"| Druid Level | Circle Spells |
+| --- | --- |
+| 3rd | _hold person_, _spike growth_ |
+| 5th | _sleet storm_, _slow_ |
+| 7th | _freedom of movement_, _ice storm_ |
+| 9th | _commune with nature_, _cone of cold_ |"
+circle_land_coast,class_feature:circleoftheland_circle_spells,Coast,"mirror_image@3,misty_step@3,water_breathing@5,water_walk@5,control_water@7,freedom_of_movement@7,conjure_elemental@9,scrying@9",,"| Druid Level | Circle Spells |
+| --- | --- |
+| 3rd | _mirror image_, _misty step_ |
+| 5th | _water breathing_, _water walk_ |
+| 7th | _control water_, _freedom of movement_ |
+| 9th | _conjure elemental_, _scrying_ |"
+circle_land_desert,class_feature:circleoftheland_circle_spells,Desert,"blur@3,silence@3,create_food_and_water@5,protection_from_energy@5,blight@7,hallucinatory_terrain@7,insect_plague@9,wall_of_stone@9",,"| Druid Level | Circle Spells |
+| --- | --- |
+| 3rd | _blur_, _silence_ |
+| 5th | _create food and water_, _protection from energy_ |
+| 7th | _blight_, _hallucinatory terrain_ |
+| 9th | _insect plague_, _wall of stone_ |"
+circle_land_forest,class_feature:circleoftheland_circle_spells,Forest,"barkskin@3,spider_climb@3,call_lightning@5,plant_growth@5,divination@7,freedom_of_movement@7,commune_with_nature@9,tree_stride@9",,"| Druid Level | Circle Spells |
+| --- | --- |
+| 3rd | _barkskin_, _spider climb_ |
+| 5th | _call lightning_, _plant growth_ |
+| 7th | _divination_, _freedom of movement_ |
+| 9th | _commune with nature_, _tree stride_ |"
+circle_land_grassland,class_feature:circleoftheland_circle_spells,Grassland,"invisibility@3,pass_without_trace@3,daylight@5,haste@5,divination@7,freedom_of_movement@7,dream@9,insect_plague@9",,"| Druid Level | Circle Spells |
+| --- | --- |
+| 3rd | _invisibility_, _pass without trace_ |
+| 5th | _daylight_, _haste_ |
+| 7th | _divination_, _freedom of movement_ |
+| 9th | _dream_, _insect plague_ |"
+circle_land_mountain,class_feature:circleoftheland_circle_spells,Mountain,"spider_climb@3,spike_growth@3,lightning_bolt@5,meld_into_stone@5,stone_shape@7,stoneskin@7,passwall@9,wall_of_stone@9",,"| Druid Level | Circle Spells |
+| --- | --- |
+| 3rd | _spider climb_, _spike growth_ |
+| 5th | _lightning bolt_, _meld into stone_ |
+| 7th | _stone shape_, _stoneskin_ |
+| 9th | _passwall_, _wall of stone_ |"
+circle_land_swamp,class_feature:circleoftheland_circle_spells,Swamp,"acid_arrow@3,darkness@3,water_walk@5,stinking_cloud@5,freedom_of_movement@7,locate_creature@7,insect_plague@9,scrying@9",,"| Druid Level | Circle Spells |
+| --- | --- |
+| 3rd | _acid arrow, darkness_ |
+| 5th | _water walk_, _stinking cloud_ |
+| 7th | _freedom of movement_, _locate creature_ |
+| 9th | _insect plague_, _scrying_ |"

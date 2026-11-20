@@ -1,4 +1,4 @@
-#content-hash: xxh64:c676bf670324940a
+#content-hash: xxh64:ecdf77e194435427
 #content-source: SRD 5.1
 #content-systems: 5e
 #content-url: https://dnd.wizards.com/resources/systems-reference-document
@@ -458,48 +458,6 @@ circleoftheland_natural_recovery,druid,2,circleoftheland,,grant_resource:natural
 For example, when you are a 4th-level druid, you can recover up to two levels worth of spell slots. You can recover either a 2nd-level slot or two 1st-level slots.",,,,,,,,ceil(class_level.druid/2),natural_recovery,5,
 circleoftheland_circle_spells,druid,2,circleoftheland,,,Circle Spells,,"Your mystical connection to the land infuses you with the ability to cast certain spells. At 3rd, 5th, 7th, and 9th level you gain access to circle spells connected to the land where you became a druid. Choose that land-arctic, coast, desert, forest, grassland, mountain, or swamp-and consult the associated list of spells.
 Once you gain access to a circle spell, you always have it prepared, and it doesn't count against the number of spells you can prepare each day. If you gain access to a spell that doesn't appear on the druid spell list, the spell is nonetheless a druid spell for you.",,1@2,,,,,,,,,
-circleoftheland_arctic,druid,2,circleoftheland,,,Arctic,,"| Druid Level | Circle Spells |
-| --- | --- |
-| 3rd | _hold person_, _spike growth_ |
-| 5th | _sleet storm_, _slow_ |
-| 7th | _freedom of movement_, _ice storm_ |
-| 9th | _commune with nature_, _cone of cold_ |",,,,,,,,,,,
-circleoftheland_coast,druid,2,circleoftheland,,,Coast,,"| Druid Level | Circle Spells |
-| --- | --- |
-| 3rd | _mirror image_, _misty step_ |
-| 5th | _water breathing_, _water walk_ |
-| 7th | _control water_, _freedom of movement_ |
-| 9th | _conjure elemental_, _scrying_ |",,,,,,,,,,,
-circleoftheland_desert,druid,2,circleoftheland,,,Desert,,"| Druid Level | Circle Spells |
-| --- | --- |
-| 3rd | _blur_, _silence_ |
-| 5th | _create food and water_, _protection from energy_ |
-| 7th | _blight_, _hallucinatory terrain_ |
-| 9th | _insect plague_, _wall of stone_ |",,,,,,,,,,,
-circleoftheland_forest,druid,2,circleoftheland,,,Forest,,"| Druid Level | Circle Spells |
-| --- | --- |
-| 3rd | _barkskin_, _spider climb_ |
-| 5th | _call lightning_, _plant growth_ |
-| 7th | _divination_, _freedom of movement_ |
-| 9th | _commune with nature_, _tree stride_ |",,,,,,,,,,,
-circleoftheland_grassland,druid,2,circleoftheland,,,Grassland,,"| Druid Level | Circle Spells |
-| --- | --- |
-| 3rd | _invisibility_, _pass without trace_ |
-| 5th | _daylight_, _haste_ |
-| 7th | _divination_, _freedom of movement_ |
-| 9th | _dream_, _insect plague_ |",,,,,,,,,,,
-circleoftheland_mountain,druid,2,circleoftheland,,,Mountain,,"| Druid Level | Circle Spells |
-| --- | --- |
-| 3rd | _spider climb_, _spike growth_ |
-| 5th | _lightning bolt_, _meld into stone_ |
-| 7th | _stone shape_, _stoneskin_ |
-| 9th | _passwall_, _wall of stone_ |",,,,,,,,,,,
-circleoftheland_swamp,druid,2,circleoftheland,,,Swamp,,"| Druid Level | Circle Spells |
-| --- | --- |
-| 3rd | _acid arrow, darkness_ |
-| 5th | _water walk_, _stinking cloud_ |
-| 7th | _freedom of movement_, _locate creature_ |
-| 9th | _insect plague_, _scrying_ |",,,,,,,,,,,
 circleoftheland_lands_stride,druid,6,circleoftheland,,,Land's Stride,,"Starting at 6th level, moving through nonmagical difficult terrain costs you no extra movement. You can also pass through nonmagical plants without being slowed by them and without taking damage from them if they have thorns, spines, or a similar hazard.
 In addition, you have advantage on saving throws against plants that are magically created or manipulated to impede movement, such those created by the
 entangle spell.",,,,,,,,,,,
@@ -558,7 +516,7 @@ hunter_hunters_prey,ranger,3,hunter,,,Hunter's Prey,,"At 3rd level, you gain one
 Colossus Slayer. Your tenacity can wear down the most potent foes. When you hit a creature with a
 weapon attack, the creature takes an extra 1d8 damage if it's below its hit point maximum. You can deal this extra damage only once per turn.
 Giant Killer. When a Large or larger creature within 5 feet of you hits or misses you with an attack, you can use your reaction to attack that creature immediately after its attack, provided that you can see the creature.
-Horde Breaker. Once on each of your turns when you make a weapon attack, you can make another attack with the same weapon against a different creature that is within 5 feet of the original target and within range of your weapon.",,,,,,,,,,,
+Horde Breaker. Once on each of your turns when you make a weapon attack, you can make another attack with the same weapon against a different creature that is within 5 feet of the original target and within range of your weapon.",,1@3,,,,,,,,,
 hunter_defensive_tactics,ranger,7,hunter,,,Defensive Tactics,,"At 7th level, you gain one of the following features of your choice.
 Escape the Horde. Opportunity attacks against you are made with disadvantage.
 Multiattack Defense. When a creature hits you with an attack, you gain a +4 bonus to AC against all subsequent attacks made by that creature for the rest of the turn.

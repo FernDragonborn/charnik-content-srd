@@ -1,17 +1,20 @@
-#content-hash: xxh64:1de976783be54937
+#content-hash: xxh64:6910cdacdb9f44bd
 #content-source: SRD 5.1
 #content-systems: 5e
 #content-url: https://dnd.wizards.com/resources/systems-reference-document
 #content-license: CC-BY-4.0
-#content-updated_at: 2026-09-22
+#content-updated_at: 2026-11-20
 #content-id: eaaa6c3a-243e-45f8-b09c-b12b2281713a
 #content-schema: 3
-id,valence,duration_rounds,effects,name_en,name_uk,text_en,text_uk
-bless,helpful,10,flat_bonus:attack+1d4;flat_bonus:saves+1d4,Bless,,"+1d4 to attack rolls and saving throws while the Bless spell lasts (concentration, up to 1 minute).",
-bane,harmful,10,flat_bonus:attack-1d4;flat_bonus:saves-1d4,Bane,,"−1d4 to attack rolls and saving throws while the Bane spell lasts (concentration, up to 1 minute).",
-shield_of_faith,helpful,100,flat_bonus:ac+2,Shield of Faith,,"+2 AC from the Shield of Faith spell (concentration, up to 10 minutes).",
-guidance,helpful,10,flat_bonus:skills+1d4,Guidance,,"+1d4 to one ability check from the Guidance cantrip (concentration, up to 1 minute).",
-haste,helpful,10,flat_bonus:ac+2;advantage:save.dex;flat_bonus:action+1,Haste,,"+2 AC, advantage on Dexterity saving throws and one additional action while hasted (concentration, up to 1 minute).",
-half_cover,helpful,,flat_bonus:ac+2;flat_bonus:save.dex+2,Half cover,,+2 to AC and Dexterity saving throws while behind half cover.,
-three_quarters_cover,helpful,,flat_bonus:ac+5;flat_bonus:save.dex+5,Three-quarters cover,,+5 to AC and Dexterity saving throws while behind three-quarters cover.,
-rage,helpful,10,apply_condition:rage,Rage,,"Raging: resistance to bludgeoning, piercing, and slashing; advantage on Strength checks and saves; bonus damage on Strength attacks. Lasts up to 1 minute.",
+id,valence,duration_rounds,effects,name_en,name_uk,text_en,text_uk,ends_with,exhaustion_on_end,expires_after
+bless,helpful,10,flat_bonus:attack+1d4;flat_bonus:saves+1d4,Bless,,"+1d4 to attack rolls and saving throws while the Bless spell lasts (concentration, up to 1 minute).",,,,
+bane,harmful,10,flat_bonus:attack-1d4;flat_bonus:saves-1d4,Bane,,"−1d4 to attack rolls and saving throws while the Bane spell lasts (concentration, up to 1 minute).",,,,
+shield_of_faith,helpful,100,flat_bonus:ac+2,Shield of Faith,,"+2 AC from the Shield of Faith spell (concentration, up to 10 minutes).",,,,
+guidance,helpful,10,flat_bonus:skills+1d4,Guidance,,"+1d4 to one ability check from the Guidance cantrip (concentration, up to 1 minute).",,,,
+haste,helpful,10,flat_bonus:ac+2;advantage:save.dex;flat_bonus:action+1,Haste,,"+2 AC, advantage on Dexterity saving throws and one additional action while hasted (concentration, up to 1 minute).",,,,
+half_cover,helpful,,flat_bonus:ac+2;flat_bonus:save.dex+2,Half cover,,+2 to AC and Dexterity saving throws while behind half cover.,,,,
+three_quarters_cover,helpful,,flat_bonus:ac+5;flat_bonus:save.dex+5,Three-quarters cover,,+5 to AC and Dexterity saving throws while behind three-quarters cover.,,,,
+rage,helpful,10,apply_condition:rage,Rage,,"Raging: resistance to bludgeoning, piercing, and slashing; advantage on Strength checks and saves; bonus damage on Strength attacks. Lasts up to 1 minute.",,,,
+reckless_attack,helpful,1,"advantage:attack.melee,str,own_turn;advantage:attacked;apply_condition:reckless_attack",Reckless Attack,,,,,,
+frenzy,helpful,10,apply_condition:frenzy,Frenzy,,,,rage,1,
+frenzy_first_turn,helpful,1,apply_condition:frenzy_first_turn,Frenzy · first turn,,,,frenzy,,

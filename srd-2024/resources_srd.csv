@@ -1,4 +1,4 @@
-#content-hash: xxh64:0c4874bf4793902d
+#content-hash: xxh64:dec62e352ef3f79c
 #content-source: SRD 5.2.1
 #content-systems: 5.5e
 #content-url: https://dnd.wizards.com/resources/systems-reference-document
@@ -30,3 +30,15 @@ innate_sorcery,Innate Sorcery,,,
 favored_enemy,Favored Enemy,,,
 paladins_smite,Paladin's Smite,,,
 magical_cunning,Magical Cunning,,,
+innate_darkness,Darkness,,,
+innate_detect_magic,Detect Magic,,,
+innate_faerie_fire,Faerie Fire,,,
+innate_false_life,False Life,,,
+innate_hellish_rebuke,Hellish Rebuke,,,
+innate_hold_person,Hold Person,,,
+innate_longstrider,Longstrider,,,
+innate_misty_step,Misty Step,,,
+innate_pass_without_trace,Pass without Trace,,,
+innate_ray_of_enfeeblement,Ray of Enfeeblement,,,
+innate_ray_of_sickness,Ray of Sickness,,,
+innate_speak_with_animals,Speak with Animals,,,

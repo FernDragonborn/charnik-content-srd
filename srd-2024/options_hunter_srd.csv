@@ -1,0 +1,12 @@
+#content-hash: xxh64:7f0f4dcf80ebbcaa
+#content-source: SRD 5.2.1
+#content-systems: 5.5e
+#content-url: https://dnd.wizards.com/resources/systems-reference-document
+#content-license: CC-BY-4.0
+#content-updated_at: 2026-11-20
+#content-id: 17be9770-95d1-4248-8535-2346baf85324
+#content-schema: 3
+#content-type: option
+id,option_of,name_en,text_en,effects
+hunter_colossus_slayer,class_feature:hunter_hunters_prey,Colossus Slayer,"Once per turn, deal an extra 1d8 when your weapon hits a creature missing hit points.",grant_roll:colossus_slayer:1d8:turn
+hunter_horde_breaker,class_feature:hunter_hunters_prey,Horde Breaker,"Once on your turn, make another attack with the same weapon against a different creature within 5 feet of the original target and within your weapon’s range. You must not have attacked the second creature this turn.",
