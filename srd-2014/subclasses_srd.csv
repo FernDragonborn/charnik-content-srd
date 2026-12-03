@@ -1,21 +1,21 @@
-#content-hash: xxh64:e7dcc9a81d060d6e
+#content-hash: xxh64:e8ac805bae681bdc
 #content-source: SRD 5.1
 #content-systems: 5e
 #content-url: https://dnd.wizards.com/resources/systems-reference-document
 #content-license: CC-BY-4.0
 #content-id: 019f6ae3-fd37-7903-ba00-ccfa91d6c74d
-#content-updated_at: 2026-08-27
+#content-updated_at: 2026-12-03
 #content-schema: 1
 id,class_id,effects,name_en,name_uk,text_en,text_uk
-pathoftheberserker,barbarian,,PathoftheBerserker,,,
-collegeoflore,bard,,CollegeofLore,,,
-lifedomain,cleric,,LifeDomain,,,
-circleoftheland,druid,,CircleoftheLand,,,
+pathoftheberserker,barbarian,,Path of the Berserker,,,
+collegeoflore,bard,,College of Lore,,,
+lifedomain,cleric,,Life Domain,,,
+circleoftheland,druid,,Circle of the Land,,,
 champion,fighter,,Champion,,,
-wayoftheopenhand,monk,,WayoftheOpenHand,,,
-oathofdevotion,paladin,,OathofDevotion,,,
+wayoftheopenhand,monk,,Way of the Open Hand,,,
+oathofdevotion,paladin,,Oath of Devotion,,,
 hunter,ranger,,Hunter,,,
 thief,rogue,,Thief,,,
-draconicbloodline,sorcerer,,DraconicBloodline,,,
-thefiend,warlock,,TheFiend,,,
-schoolofevocation,wizard,,SchoolofEvocation,,,
+draconicbloodline,sorcerer,,Draconic Bloodline,,,
+thefiend,warlock,,The Fiend,,,
+schoolofevocation,wizard,,School of Evocation,,,
