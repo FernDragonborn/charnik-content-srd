@@ -1,11 +1,11 @@
-#content-hash: xxh64:8885222a00486b15
+#content-hash: xxh64:b5da1bf1b31793d3
 #content-source: SRD 5.2.1
 #content-systems: 5.5e
 #content-url: https://dnd.wizards.com/resources/systems-reference-document
 #content-license: CC-BY-4.0
 #content-id: 019f6ae3-fa92-7ecb-9807-4042842f8ba9
 #content-schema: 3
-#content-updated_at: 2026-10-22
+#content-updated_at: 2026-12-05
 id,category,tags,damage,base_item_id,effects,rarity,cost,weight_lb,name_en,name_uk,text_en,text_uk,bonus_choice,choice_options,instance_name
 club,weapon,"simple, melee, light, mastery:slow",1d4 bludgeoning,,,,1 SP,2,Club,,,,,,
 dagger,weapon,"simple, melee, finesse, light, thrown:20/60, mastery:nick",1d4 piercing,,,,2 GP,1,Dagger,,,,,,
@@ -102,6 +102,16 @@ herbalism_kit,tool,ability:int,,,,,5 GP,3,Herbalism Kit,,"Utilize: Identify a pl
 Craft: Antitoxin, Candle, Healer's Kit, Potion of Healing",,,,
 musical_instrument,tool,"ability:cha, musical_instrument",,,,,,,Musical Instrument,,"Utilize: Play a known tune (DC 10), or improvise a song (DC 15)
 Variants: Bagpipes (30 GP, 6 lb.), drum (6 GP, 3 lb.), dulcimer (25 GP, 10 lb.), flute (2 GP, 1 lb.), horn (3 GP, 2 lb.), lute (35 GP, 2 lb.), lyre (30 GP, 2 lb.), pan flute (12 GP, 2 lb.), shawm (2 GP, 1 lb.), viol (30 GP, 1 lb.)",,,,
+bagpipes,tool,"ability:cha, musical_instrument",,,,,30 GP,6,Bagpipes,,"Utilize: Play a known tune (DC 10), or improvise a song (DC 15)",,,,
+drum,tool,"ability:cha, musical_instrument",,,,,6 GP,3,Drum,,"Utilize: Play a known tune (DC 10), or improvise a song (DC 15)",,,,
+dulcimer,tool,"ability:cha, musical_instrument",,,,,25 GP,10,Dulcimer,,"Utilize: Play a known tune (DC 10), or improvise a song (DC 15)",,,,
+flute,tool,"ability:cha, musical_instrument",,,,,2 GP,1,Flute,,"Utilize: Play a known tune (DC 10), or improvise a song (DC 15)",,,,
+horn,tool,"ability:cha, musical_instrument",,,,,3 GP,2,Horn,,"Utilize: Play a known tune (DC 10), or improvise a song (DC 15)",,,,
+lute,tool,"ability:cha, musical_instrument",,,,,35 GP,2,Lute,,"Utilize: Play a known tune (DC 10), or improvise a song (DC 15)",,,,
+lyre,tool,"ability:cha, musical_instrument",,,,,30 GP,2,Lyre,,"Utilize: Play a known tune (DC 10), or improvise a song (DC 15)",,,,
+pan_flute,tool,"ability:cha, musical_instrument",,,,,12 GP,2,Pan Flute,,"Utilize: Play a known tune (DC 10), or improvise a song (DC 15)",,,,
+shawm,tool,"ability:cha, musical_instrument",,,,,2 GP,1,Shawm,,"Utilize: Play a known tune (DC 10), or improvise a song (DC 15)",,,,
+viol,tool,"ability:cha, musical_instrument",,,,,30 GP,1,Viol,,"Utilize: Play a known tune (DC 10), or improvise a song (DC 15)",,,,
 navigators_tools,tool,ability:wis,,,,,25 GP,2,Navigator's Tools,,"Utilize: Plot a course (DC 10), or determine position by stargazing (DC 15)",,,,
 poisoners_kit,tool,ability:int,,,,,50 GP,2,Poisoner's Kit,,"Utilize: Detect a poisoned object (DC 10)
 Craft: Basic Poison",,,,
