@@ -1,14 +1,14 @@
-#content-hash: xxh64:759ceb52befc61f6
+#content-hash: xxh64:d4c21e95648ecbf1
 #content-source: SRD 5.1
 #content-systems: 5e
 #content-url: https://dnd.wizards.com/resources/systems-reference-document
 #content-license: CC-BY-4.0
 #content-id: 019f859d-bfd4-717c-bb8d-cd555a0e6807
-#content-updated_at: 2026-11-20
+#content-updated_at: 2026-12-06
 #content-schema: 1
 id,resource_id,cost,action,action_type,name_en,name_uk,text_en,text_uk,granted_by,available,cadence
 flurry_of_blows,ki,1,attack:unarmed_strike:2,bonus_action,Flurry of Blows,,"Immediately after the Attack action, make two Unarmed Strikes as a Bonus Action.",,,,
-patient_defense,ki,1,note:Take the Dodge action,bonus_action,Patient Defense,,Take the Dodge action as a Bonus Action.,,,,
+patient_defense,ki,1,apply_effect:dodging,bonus_action,Patient Defense,,Take the Dodge action as a Bonus Action.,,,,
 step_of_the_wind,ki,1,note:Disengage or Dash; jump distance doubled,bonus_action,Step of the Wind,,Take the Disengage or Dash action as a Bonus Action; your jump distance is doubled.,,,,
 fighter_second_wind,second_wind,1,heal:1d10+class_level.fighter,bonus_action,Second Wind,,Regain hit points equal to 1d10 + your fighter level.,,,,
 fighter_action_surge,action_surge,1,gain_action,free,Action Surge,,Take one additional action on your turn.,,,,

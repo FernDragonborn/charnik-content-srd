@@ -1,9 +1,9 @@
-#content-hash: xxh64:f62664ef66295d28
+#content-hash: xxh64:99a017b6cd59b621
 #content-source: SRD 5.2.1
 #content-systems: 5.5e
 #content-url: https://www.dndbeyond.com/srd
 #content-license: CC-BY-4.0
-#content-updated_at: 2026-11-22
+#content-updated_at: 2026-12-06
 #content-id: 0bdcdaf7-01f8-4998-8cd6-d23333c62cb9
 #content-schema: 3
 id,valence,duration_rounds,effects,name_en,name_uk,text_en,text_uk,ends_with,exhaustion_on_end,expires_after,ends_if
@@ -19,3 +19,4 @@ innate_sorcery,helpful,10,"flat_bonus:spell_dc.sorcerer+1;advantage:attack.spell
 reckless_attack,helpful,1,advantage:attack.str;advantage:attacked;apply_condition:reckless_attack,Reckless Attack,,,,,,,
 steady_aim,helpful,1,set_override:speed:0:cap,Steady Aim · speed,,,,,,,
 steady_aim_advantage,helpful,1,advantage:attack,Steady Aim · next attack,,,,steady_aim,,attack,
+dodging,helpful,1,disadvantage:attacked;advantage:save.dex,Dodging,,"Until the start of your next turn, any attack roll made against you has Disadvantage if you can see the attacker, and you make Dexterity saving throws with Advantage. You lose these benefits if you have the Incapacitated condition or if your Speed is 0.",,,,,has_condition.incapacitated or speed<=0
